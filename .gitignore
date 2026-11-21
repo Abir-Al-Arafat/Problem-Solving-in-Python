@@ -126,5 +126,5 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
-config.bat
 node_modules
+config.bat
